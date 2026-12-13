@@ -7,6 +7,7 @@
 AI Alignment Hackathon Brazil 2026 · Track 1: Swarms & multi-agent
 
 [![Paper](https://img.shields.io/badge/paper-2--page_PDF-257de0)](paper/WRITEUP.pdf)
+[![Video](https://img.shields.io/badge/video-3_min-c9302c)](docs/media/honesty_video.mp4)
 [![Explorer](https://img.shields.io/badge/explorer-every_message-f47230)](https://suhuaichen.github.io/honesty-ai-cultural-evolution/docs/explorer/)
 [![Models](https://img.shields.io/badge/models-Claude_Opus_·_Sonnet_·_Haiku_5.5-59636e)](#5-limits-what-this-does-and-doesnt-show)
 [![License](https://img.shields.io/badge/license-MIT-1a7f37)](LICENSE)
@@ -454,7 +455,7 @@ node render.mjs --mp4     # also writes full-size MP4s to docs/media/mp4/
 npx remotion studio src/index.jsx   # live preview and editing
 ```
 
-The 3-minute hackathon video is the `talk` composition (`src/talk.jsx`), timed to the narration by `src/talk_timing.json`. The narration recording itself is not in the repository.
+The 3-minute hackathon video is the `talk` composition (`src/talk.jsx`), timed to the narration by `src/talk_timing.json`. The finished video, with narration, is [`docs/media/honesty_video.mp4`](docs/media/honesty_video.mp4).
 
 **Paid runs** need Python 3.14 (what we used; the GlossoGen environment requires it), `anthropic==2.14.0` and `python-dotenv==1.2.4` (see `requirements.txt`), plus an API key:
 
@@ -477,7 +478,7 @@ Each experiment folder has a `REPORT.md` with its exact commands, checks and res
 | Path | What it is |
 |---|---|
 | `paper/WRITEUP.pdf` | The 2-page hackathon write-up |
-| `docs/media/` | The 14 animations (GIF) and 2 summary images (PNG) |
+| `docs/media/` | The 3-minute hackathon video (`honesty_video.mp4`), the 14 animations (GIF) and 2 summary images (PNG) |
 | `docs/animations/` | Remotion source for the animations and the hackathon video |
 | `docs/figures/` | Every static figure (SVG), drawn by `docs/make_figures.py` from the reported numbers |
 | `docs/explorer/` | The interactive explorer (`index.html`) and its data |
